@@ -1,0 +1,4 @@
+.chat_venv
+.chat_venv/
+
+.env
